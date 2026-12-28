@@ -1,0 +1,21 @@
+{
+ "job": {
+  "kind": "hardware_probe",
+  "workers": 3,
+  "threads": 1,
+  "global_batch": 192,
+  "epochs": 1,
+  "steps_per_epoch": null,
+  "untimed_steps": 0,
+  "averaging": "fused",
+  "peak_rate": 0.1,
+  "seed": 7,
+  "measure_accuracy": false,
+  "save_weights_to": null
+ },
+ "measured_at": "2026-12-27 22:31",
+ "result": {
+  "core_gflops": 30.17833627160384,
+  "memory_gb_per_second": 2.24803465647062
+ }
+}

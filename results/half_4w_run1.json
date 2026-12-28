@@ -1,0 +1,39 @@
+{
+ "job": {
+  "kind": "train",
+  "workers": 4,
+  "threads": 1,
+  "global_batch": 192,
+  "epochs": 1,
+  "steps_per_epoch": 35,
+  "untimed_steps": 5,
+  "averaging": "half",
+  "peak_rate": 0.1,
+  "seed": 7,
+  "measure_accuracy": false,
+  "save_weights_to": null
+ },
+ "measured_at": "2026-12-27 22:08",
+ "result": {
+  "history": [
+   {
+    "epoch": 1,
+    "epoch_seconds": 6.767912500072271,
+    "step_seconds": 0.22559708333574235,
+    "training_seconds_so_far": 6.767912500072271,
+    "train_loss": 2.6401794382504056,
+    "phase_seconds_per_step": {
+     "data": 0.007993175003988048,
+     "compute": 0.16424713083348857,
+     "wait": 0.01674458915561748,
+     "exchange": 0.029892287508118898,
+     "update": 0.0065383091801777486
+    }
+   }
+  ],
+  "training_seconds": 6.767912500072271,
+  "replica_difference": 0.0,
+  "payload_bytes": 689732,
+  "steps_per_epoch": 35
+ }
+}

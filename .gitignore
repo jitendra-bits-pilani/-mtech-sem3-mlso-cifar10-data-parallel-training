@@ -1,0 +1,8 @@
+# CIFAR-10 is downloaded by the program (the archive is over GitHub's file limit)
+data/
+__pycache__/
+.ipynb_checkpoints/
+*.checkpoint
+*.checkpoint.part
+# course material, not ours to redistribute
+CIFAR10_Problem_Statement.pdf

@@ -1,0 +1,35 @@
+{
+ "job": {
+  "kind": "all_reduce_probe",
+  "workers": 6,
+  "threads": 1,
+  "global_batch": 192,
+  "epochs": 1,
+  "steps_per_epoch": null,
+  "untimed_steps": 0,
+  "averaging": "fused",
+  "peak_rate": 0.1,
+  "seed": 7,
+  "measure_accuracy": false,
+  "save_weights_to": null,
+  "value_counts": [
+   1000,
+   10000,
+   100000,
+   344866,
+   1000000,
+   4000000
+  ]
+ },
+ "measured_at": "2026-12-27 22:32",
+ "result": {
+  "all_reduce_seconds": {
+   "1000": 0.007362491645229359,
+   "10000": 0.007648124980429809,
+   "100000": 0.00782198334733645,
+   "344866": 0.012052875031561902,
+   "1000000": 0.04452200833475217,
+   "4000000": 0.17801110836444423
+  }
+ }
+}
